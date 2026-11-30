@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Olraido OÜ - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="avaleht.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Olraido OÜ</h1>
+        <p class="tagline">Construction and real estate services</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="index-en.html" aria-current="page">Home</a>
+        <a href="about-en.html">About</a>
+        <a href="contact-en.html">Contact</a>
+        <span class="language-switcher" role="group" aria-label="Choose language">
+            <a href="index.html" lang="et">ET</a>
+            <a href="index-en.html" aria-current="page" lang="en">EN</a>
+        </span>
+    </nav>
+
+    <main>
+        <section class="intro" aria-labelledby="home-title">
+            <h2 id="home-title">Welcome!</h2>
+            <p>Olraido OÜ works in construction and real estate. We offer practical solutions for homes and property-related needs.</p>
+            <p>Every property or construction project starts with a thoughtful plan. We help find the right direction and focus on solutions that meet the needs of both the property and the client.</p>
+            <p>Whether you are planning an upgrade, renovation or have a property question, we approach every project with care and personal attention. Our aim is to make the process clear and reach a practical result.</p>
+            <p><a href="contact-en.html">Get in touch</a> to discuss your plans.</p>
+        </section>
+
+        <section aria-labelledby="gallery-title">
+            <h2 id="gallery-title">Perfectly ordinary property listings</h2>
+            <p class="gallery-hint">A rare collection of homes where straight angles are merely a suggestion. Click a picture to see it larger.</p>
+            <p class="price-disclaimer">Please note: these listings and prices are fictional jokes, not real offers.</p>
+            <div class="work-gallery">
+                <article class="property-card">
+                    <button class="gallery-item" type="button" data-gallery-index="0" aria-label="View larger: a clay house with a very down-to-earth floor">
+                        <img src="images/4jc02o.png" alt="Clay house in a yard with muddy ground all around">
+                        <span class="image-action">View image</span>
+                    </button>
+                    <div class="property-copy">
+                        <h3>Clay House with Natural Floor Heating</h3>
+                        <p>Open-plan living where the walls and the ground are exceptionally close.</p>
+                        <p class="property-price">Price: €140,000</p>
+                    </div>
+                </article>
+                <article class="property-card">
+                    <button class="gallery-item" type="button" data-gallery-index="1" aria-label="View larger: a house reaching across the road">
+                        <img src="images/images.jpg" alt="Tall narrow building with upper floors extending far over the road">
+                        <span class="image-action">View image</span>
+                    </button>
+                    <div class="property-copy">
+                        <h3>Over-the-Road Villa</h3>
+                        <p>A balcony home where you can almost reach the neighbours. Almost.</p>
+                        <p class="property-price">Price: €1,200,000</p>
+                    </div>
+                </article>
+                <article class="property-card">
+                    <button class="gallery-item" type="button" data-gallery-index="2" aria-label="View larger: a house aspiring to reach the clouds">
+                        <img src="images/images1.jpg" alt="Unusually narrow and tall house with a balcony at the top">
+                        <span class="image-action">View image</span>
+                    </button>
+                    <div class="property-copy">
+                        <h3>Skyscraper for Beginners</h3>
+                        <p>All amenities, vertically arranged. The lift is an optional daydream.</p>
+                        <p class="property-price">Price: One left leg</p>
+                    </div>
+                </article>
+                <article class="property-card">
+                    <button class="gallery-item" type="button" data-gallery-index="3" aria-label="View larger: a smiling house at the edge of the woods">
+                        <img src="images/wild.jpg" alt="Yellow wooden house with round windows and a wide curved window that looks like a smile">
+                        <span class="image-action">View image</span>
+                    </button>
+                    <div class="property-copy">
+                        <h3>The Smiling House</h3>
+                        <p>A home that greets you every day with a big, smiling window. Bad moods are not allowed inside.</p>
+                        <p class="property-price">Price: A case of beer and a tower of gold</p>
+                    </div>
+                </article>
+                <article class="property-card">
+                    <button class="gallery-item" type="button" data-gallery-index="4" aria-label="View larger: a house on a rocky island in a lake">
+                        <img src="images/original.jpg" alt="Small wooden house perched on a lone rocky island in a blue lake">
+                        <span class="image-action">View image</span>
+                    </button>
+                    <div class="property-copy">
+                        <h3>Private Island House</h3>
+                        <p>Neighbours are far away, and you can only reach the mailbox if you can swim and the weather is good. Not recommended for Pomeranians!</p>
+                        <p class="property-price">Price: €5,000,000</p>
+                    </div>
+                </article>
+                <article class="property-card">
+                    <button class="gallery-item" type="button" data-gallery-index="5" aria-label="View larger: a bricklayer building a brick wall">
+                        <img src="images/images2.jpg" alt="Builder laying bricks on the wall of a house under construction">
+                        <span class="image-action">View image</span>
+                    </button>
+                    <div class="property-copy">
+                        <h3>Luxury Villa by the Mediterranean</h3>
+                        <p>Construction is underway, led by our very own Kurotškin. He is the world's best site foreman if you count up from last place! The buyer also gets one brick and the right to choose where the next one goes.</p>
+                        <p class="property-price">Price: Your firstborn child</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <dialog class="gallery-dialog" id="gallery-dialog" aria-label="Image gallery">
+            <img id="gallery-image" src="" alt="">
+            <p id="gallery-caption" aria-live="polite"></p>
+            <div class="gallery-controls">
+                <button id="gallery-previous" type="button">Previous</button>
+                <button id="gallery-next" type="button">Next</button>
+                <button id="gallery-close" type="button">Close</button>
+            </div>
+        </dialog>
+    </main>
+
+    <footer>
+        <p>Olraido OÜ</p>
+    </footer>
+</body>
+</html>
