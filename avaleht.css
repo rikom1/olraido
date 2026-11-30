@@ -1,0 +1,131 @@
+.intro {
+    padding: 14px 16px;
+    background: #f5efdf;
+    border-left: 4px solid #8b3f2f;
+}
+
+.work-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin: 14px 0;
+}
+
+.price-disclaimer {
+    padding: 9px 12px;
+    background: #f3e5c4;
+    border: 1px dashed #8b3f2f;
+    color: #633624;
+    font-weight: bold;
+}
+
+.property-card {
+    overflow: hidden;
+    background: #f5efdf;
+    border: 1px solid #b9a783;
+    box-shadow: 3px 3px 0 #ddd0aa;
+}
+
+.gallery-item {
+    position: relative;
+    display: block;
+    width: 100%;
+    padding: 5px 5px 0;
+    background: #fffaf0;
+    border: 0;
+    cursor: zoom-in;
+}
+
+.gallery-item img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    background: #e8dfc9;
+}
+
+.image-action {
+    position: absolute;
+    right: 12px;
+    bottom: 10px;
+    padding: 3px 8px;
+    background: #fffaf0;
+    border: 1px solid #aa9164;
+    color: #57351e;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+.property-copy {
+    padding: 10px 13px 13px;
+}
+
+.property-copy h3 {
+    margin: 0 0 6px;
+    color: #633624;
+    font-family: "Times New Roman", serif;
+    font-size: 1.25rem;
+}
+
+.property-copy p {
+    margin: 6px 0;
+}
+
+.property-price {
+    padding-top: 7px;
+    border-top: 1px solid #c9b991;
+    color: #8b3f2f;
+    font-weight: bold;
+}
+
+.gallery-hint {
+    color: #59452e;
+    font-size: 0.9rem;
+}
+
+.gallery-dialog {
+    width: min(760px, calc(100% - 32px));
+    max-height: 90vh;
+    padding: 16px;
+    background: #fffaf0;
+    border: 3px outset #c18b68;
+    color: #302719;
+}
+
+.gallery-dialog::backdrop {
+    background: rgb(25 20 14 / 75%);
+}
+
+.gallery-dialog img {
+    display: block;
+    max-width: 100%;
+    max-height: 65vh;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+.gallery-controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.gallery-controls button {
+    padding: 7px 12px;
+    background: #ddd0aa;
+    border: 2px outset #c9b991;
+    color: #302719;
+    font: inherit;
+    cursor: pointer;
+}
+
+@media (max-width: 700px) {
+    .work-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item img {
+        height: 240px;
+    }
+}

@@ -1,0 +1,16 @@
+.about-copy {
+    padding: 14px 18px;
+    background: #f5efdf;
+    border: 1px solid #b9a783;
+}
+
+.about-values {
+    margin: 16px 0;
+    padding: 12px 18px 12px 38px;
+    background: #e8dfc9;
+    border: 1px solid #b9a783;
+}
+
+.about-values li {
+    margin: 5px 0;
+}

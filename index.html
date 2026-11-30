@@ -2,69 +2,124 @@
 <html lang="et">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Olraido OÜ - Avaleht</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="gallery.css?v=1">
-    <script src="gallery.js?v=1" defer></script>
+    <link rel="stylesheet" href="avaleht.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
+    <header>
+        <h1>Olraido OÜ</h1>
+        <p class="tagline">Ehitus- ja kinnisvarateenused</p>
+    </header>
 
-    <h1>Olraido OÜ</h1>
-    <p>Ehitus- ja kinnisvarateenused</p>
-
-    <nav>
-        <a href="index.html">Avaleht</a> |
-        <a href="about.html">Meist</a> |
+    <nav aria-label="Põhinavigatsioon">
+        <a href="index.html" aria-current="page">Avaleht</a>
+        <a href="about.html">Meist</a>
         <a href="kontakt.html">Kontakt</a>
+        <span class="language-switcher" role="group" aria-label="Keele valik">
+            <a href="index.html" aria-current="page" lang="et">ET</a>
+            <a href="index-en.html" lang="en">EN</a>
+        </span>
     </nav>
 
-    <hr>
+    <main>
+        <section class="intro" aria-labelledby="home-title">
+            <h2 id="home-title">Tere tulemast!</h2>
+            <p>Olraido OÜ tegutseb ehitus- ja kinnisvaravaldkonnas. Pakume praktilisi lahendusi kodu ja kinnisvaraga seotud vajadustele.</p>
+            <p>Iga kinnisvara- ja ehitusprojekt algab läbimõeldud plaanist. Aitame leida sobiva suuna ning hoiame tähelepanu sellel, et lahendus vastaks objekti ja kliendi vajadustele.</p>
+            <p>Olenemata sellest, kas plaanis on uuendus, korrastustöö või kinnisvaraga seotud küsimus, suhtume igasse ettevõtmisse hoolikalt ja personaalselt. Meie eesmärk on muuta asjaajamine selgeks ning jõuda praktilise tulemuseni.</p>
+            <p><a href="kontakt.html">Võta meiega ühendust</a>, et oma plaanidest rääkida.</p>
+        </section>
 
-    <h2>Avaleht</h2>
-    <p>Tere tulemast Olraido OÜ veebilehele!</p>
-    <p>Olraido OÜ tegutseb ehitus- ja kinnisvaravaldkonnas. Pakume praktilisi lahendusi kodu ja kinnisvaraga seotud vajadustele.</p>
-    <p><a href="kontakt.html">Võta meiega ühendust</a></p>
-
-    <hr>
-
-    <h2>Varasemad tööd</h2>
-    <div class="work-gallery">
-        <button type="button" onclick="openModal(); currentSlide(1)" aria-label="Ava esimene pilt">
-            <img src="images/4jc02o.png" alt="Ühekorruseline hoone õuealal">
-        </button>
-        <button type="button" onclick="openModal(); currentSlide(2)" aria-label="Ava teine pilt">
-            <img src="images/images.jpg" alt="Mitmekorruseline hoone">
-        </button>
-        <button type="button" onclick="openModal(); currentSlide(3)" aria-label="Ava kolmas pilt">
-            <img src="images/images1.jpg" alt="Mitmekorruseline hoone rõdudega">
-        </button>
-    </div>
-
-    <div id="myModal" class="modal" role="dialog" aria-label="Tööde pildigalerii">
-        <button type="button" class="close" onclick="closeModal()" aria-label="Sulge pilt">&times;</button>
-        <div class="modal-content">
-            <div class="mySlides">
-                <img src="images/4jc02o.png" alt="Ühekorruseline hoone õuealal">
-                <p>1 / 3 – Ühekorruseline hoone õuealal</p>
+        <section aria-labelledby="gallery-title">
+            <h2 id="gallery-title">Täiesti tavalised kinnisvarapakkumised</h2>
+            <p class="gallery-hint">Meie eriti haruldane valik maju, mille puhul sirged nurgad on lihtsalt soovituslikud. Klõpsa pildil, et seda suuremalt vaadata.</p>
+            <p class="price-disclaimer">NB! Hinnad ja kuulutused on väljamõeldud huumor. Need ei ole päris pakkumised.</p>
+            <div class="work-gallery">
+                <article class="property-card">
+                    <button class="gallery-item" type="button" data-gallery-index="0" aria-label="Vaata suuremalt: savimaja, millel on väga maalähedane põrand">
+                        <img src="images/4jc02o.png" alt="Savimaja hoovialal, porine pinnas ümberringi">
+                        <span class="image-action">Ava pilt</span>
+                    </button>
+                    <div class="property-copy">
+                        <h3>Savimaja loodusliku põrandaküttega</h3>
+                        <p>Avatud planeeringuga kodu, kus seinad ja maa on omavahel väga lähedased.</p>
+                        <p class="property-price">Hind: 140 000 €</p>
+                    </div>
+                </article>
+                <article class="property-card">
+                    <button class="gallery-item" type="button" data-gallery-index="1" aria-label="Vaata suuremalt: maja, mis sirutab end üle tee">
+                        <img src="images/images.jpg" alt="Kõrge kitsas hoone, mille ülemised korrused ulatuvad kaugele üle tee">
+                        <span class="image-action">Ava pilt</span>
+                    </button>
+                    <div class="property-copy">
+                        <h3>Üle-tee villa</h3>
+                        <p>Rõduga kodu, kus naabrite juurde saab peaaegu käe ulatada. Peaaegu.</p>
+                        <p class="property-price">Hind: 1 200 000 €</p>
+                    </div>
+                </article>
+                <article class="property-card">
+                    <button class="gallery-item" type="button" data-gallery-index="2" aria-label="Vaata suuremalt: maja, mis pürgib pilvedesse">
+                        <img src="images/images1.jpg" alt="Ebatavaliselt kitsas ja kõrge maja, mille tipus on rõdu">
+                        <span class="image-action">Ava pilt</span>
+                    </button>
+                    <div class="property-copy">
+                        <h3>Pilvelõhkuja algajale</h3>
+                        <p>Kõik mugavused vertikaalselt. Lift on kujutlusvõimes lisavarustus.</p>
+                        <p class="property-price">Hind: Vasak jalg</p>
+                    </div>
+                </article>
+                <article class="property-card">
+                    <button class="gallery-item" type="button" data-gallery-index="3" aria-label="Vaata suuremalt: naerunäoga maja metsa servas">
+                        <img src="images/wild.jpg" alt="Kollane puitmaja, mille ümarad aknad ja lai kaarjas aken meenutavad naeratavat nägu">
+                        <span class="image-action">Ava pilt</span>
+                    </button>
+                    <div class="property-copy">
+                        <h3>Naerunäoga maja</h3>
+                        <p>Kodu, mis tervitab sind iga päev suure aknanaeratusega. Halba tuju sisse ei lubata.</p>
+                        <p class="property-price">Hind: Kast õllet ja torn kuldset</p>
+                    </div>
+                </article>
+                <article class="property-card">
+                    <button class="gallery-item" type="button" data-gallery-index="4" aria-label="Vaata suuremalt: järves asuv maja kaljusaarel">
+                        <img src="images/original.jpg" alt="Väike puumaja seisab üksikul kaljusaarel keset sinist järve">
+                        <span class="image-action">Ava pilt</span>
+                    </button>
+                    <div class="property-copy">
+                        <h3>Privaatne järvesaar majaga</h3>
+                        <p>Naabrid on kaugel ja postkastini pääseb ainult ujumisoskuse ning hea ilmaga. Pomšidele ei soovita!</p>
+                        <p class="property-price">Hind: 5 000 000 €</p>
+                    </div>
+                </article>
+                <article class="property-card">
+                    <button class="gallery-item" type="button" data-gallery-index="5" aria-label="Vaata suuremalt: müürsepp laob telliskiviseina">
+                        <img src="images/images2.jpg" alt="Ehitusmees laob telliseid poolelioleva hoone seina külge">
+                        <span class="image-action">Ava pilt</span>
+                    </button>
+                    <div class="property-copy">
+                        <h3>Luksuslik villa vahemere ääres</h3>
+                        <p>Ehitus käib, meie enda Kurotškini poolt. Kuigi natuke purjutab, on ta maailmas tagant poolt esimene kõige parem objemees. Lisaks sellele saab ostja kaasa ühe tellise ja õiguse öelda, kuhu järgmine panna.</p>
+                        <p class="property-price">Hind: Esimene laps</p>
+                    </div>
+                </article>
             </div>
-            <div class="mySlides">
-                <img src="images/images.jpg" alt="Mitmekorruseline hoone">
-                <p>2 / 3 – Mitmekorruseline hoone</p>
-            </div>
-            <div class="mySlides">
-                <img src="images/images1.jpg" alt="Mitmekorruseline hoone rõdudega">
-                <p>3 / 3 – Mitmekorruseline hoone rõdudega</p>
-            </div>
-            <button type="button" class="prev" onclick="plusSlides(-1)" aria-label="Eelmine pilt">&#10094;</button>
-            <button type="button" class="next" onclick="plusSlides(1)" aria-label="Järgmine pilt">&#10095;</button>
-        </div>
-    </div>
+        </section>
 
-    <hr>
+        <dialog class="gallery-dialog" id="gallery-dialog" aria-label="Piltide galerii">
+            <img id="gallery-image" src="" alt="">
+            <p id="gallery-caption" aria-live="polite"></p>
+            <div class="gallery-controls">
+                <button id="gallery-previous" type="button">Eelmine</button>
+                <button id="gallery-next" type="button">Järgmine</button>
+                <button id="gallery-close" type="button">Sulge</button>
+            </div>
+        </dialog>
+    </main>
 
     <footer>
         <p>Olraido OÜ</p>
     </footer>
-
 </body>
 </html>
