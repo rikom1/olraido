@@ -1,32 +1,46 @@
 <!DOCTYPE html>
 <html lang="et">
 <head>
-	<meta charset="UTF-8">
-	<title>Olraido OÜ - Meist</title>
-	<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Olraido OÜ - Meist</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="meist.css">
 </head>
 <body>
+    <header>
+        <h1>Olraido OÜ</h1>
+        <p class="tagline">Ehitus- ja kinnisvarateenused</p>
+    </header>
 
-	<h1>Olraido OÜ</h1>
-	<p>Ehitus- ja kinnisvarateenused</p>
+    <nav aria-label="Põhinavigatsioon">
+        <a href="index.html">Avaleht</a>
+        <a href="about.html" aria-current="page">Meist</a>
+        <a href="kontakt.html">Kontakt</a>
+        <span class="language-switcher" role="group" aria-label="Keele valik">
+            <a href="about.html" aria-current="page" lang="et">ET</a>
+            <a href="about-en.html" lang="en">EN</a>
+        </span>
+    </nav>
 
-	<nav>
-		<a href="index.html">Avaleht</a> |
-		<a href="about.html">Meist</a> |
-		<a href="kontakt.html">Kontakt</a>
-	</nav>
+    <main>
+        <h2>Meist</h2>
+        <div class="about-copy">
+            <p>Olraido OÜ tegutseb ehitus- ja kinnisvaravaldkonnas. Meie jaoks algab hea tulemus kliendi vajaduste mõistmisest ja selgest kokkuleppest.</p>
+            <p>Läheneme igale objektile eraldi, sest hoonete seisukord, kasutusotstarve ja inimeste soovid on erinevad. Pakume praktilist tuge ehituse ja kinnisvaraga seotud küsimustes ning aitame leida olukorrale sobiva lahenduse.</p>
+            <p>Peame oluliseks asjalikku suhtlust, hoolikat planeerimist ja tööde käigus kokkulepitud eesmärkidest lähtumist. Soovime, et koostöö oleks kliendi jaoks arusaadav algusest kuni tulemuseni.</p>
+        </div>
+        <h2>Meie tööpõhimõtted</h2>
+        <ul class="about-values">
+            <li>Kuulame kliendi soove ja selgitame välja projekti vajadused.</li>
+            <li>Planeerime tööd ja lepime olulised sammud enne kokku.</li>
+            <li>Otsime praktilisi lahendusi, mis sobivad konkreetse objekti ja eesmärgiga.</li>
+        </ul>
+        <p>Kui soovid oma plaanidest rääkida või lisateavet küsida, <a href="kontakt.html">võta meiega ühendust</a>.</p>
+    </main>
 
-	<hr>
-
-	<h2>Meist</h2>
-	<p>Olraido OÜ tegeleb ehitus- ja kinnisvarateenustega.</p>
-	<p>Lisateabe saamiseks <a href="kontakt.html">võta meiega ühendust</a>.</p>
-
-	<hr>
-
-	<footer>
-		<p>Olraido OÜ</p>
-	</footer>
-
+    <footer>
+        <p>Olraido OÜ</p>
+    </footer>
 </body>
 </html>
